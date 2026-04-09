@@ -1,0 +1,21 @@
+# Environment
+.env
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# uv
+uv.lock
+
+# Results (regenerierbar, teils große JSON-Dateien)
+results/
+*.zip
+
+# Destatis-Quelldatei (zu groß für Git)
+data/AuszugGV3QAktuell.xlsx
+
+# IDE
+.vscode/
+.idea/

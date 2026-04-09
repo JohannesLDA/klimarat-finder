@@ -1,0 +1,707 @@
+gemeinde,bundesland,einwohner,typ
+Berlin,Berlin,3685265,Stadt
+Hamburg,Hamburg,1862565,Gemeinde
+München,Bayern,1505005,Stadt
+Köln,Nordrhein-Westfalen,1024621,Stadt
+Frankfurt am Main,Hessen,756021,Stadt
+Düsseldorf,Nordrhein-Westfalen,618685,Stadt
+Stuttgart,Baden-Württemberg,612663,Stadt
+Leipzig,Sachsen,611850,Stadt
+Dortmund,Nordrhein-Westfalen,603462,Stadt
+Bremen,Bremen,586271,Stadt
+Essen,Nordrhein-Westfalen,574682,Stadt
+Dresden,Sachsen,564904,Stadt
+Nürnberg,Bayern,529508,Gemeinde
+Hannover,Niedersachsen,522131,Stadt
+Duisburg,Nordrhein-Westfalen,502270,Stadt
+Bochum,Nordrhein-Westfalen,358676,Stadt
+Wuppertal,Nordrhein-Westfalen,358193,Stadt
+Bielefeld,Nordrhein-Westfalen,331605,Stadt
+Bonn,Nordrhein-Westfalen,323336,Stadt
+Mannheim,Baden-Württemberg,318035,Gemeinde
+Karlsruhe,Baden-Württemberg,309050,Stadt
+Münster,Nordrhein-Westfalen,308258,Stadt
+Augsburg,Bayern,301105,Gemeinde
+Wiesbaden,Hessen,288850,Stadt
+Gelsenkirchen,Nordrhein-Westfalen,267930,Stadt
+Mönchengladbach,Nordrhein-Westfalen,267213,Stadt
+Aachen,Nordrhein-Westfalen,262670,Stadt
+Braunschweig,Niedersachsen,252962,Stadt
+Kiel,Schleswig-Holstein,252668,Stadt
+Chemnitz,Sachsen,245618,Stadt
+Magdeburg,Sachsen-Anhalt,244329,Stadt
+Freiburg im Breisgau,Baden-Württemberg,237460,Stadt
+Krefeld,Nordrhein-Westfalen,231406,Stadt
+Halle (Saale),Sachsen-Anhalt,226767,Stadt
+Mainz,Rheinland-Pfalz,224684,Stadt
+Erfurt,Thüringen,218793,Stadt
+Lübeck,Schleswig-Holstein,216889,Stadt
+Oberhausen,Nordrhein-Westfalen,213646,Stadt
+"Rostock, Hanse- und Universitätsstadt",Mecklenburg-Vorpommern,205307,Gemeinde
+"Kassel, documenta-Stadt",Hessen,197230,Gemeinde
+Hagen der FernUniversität,Nordrhein-Westfalen,190384,Stadt
+Potsdam,Brandenburg,184754,Stadt
+Saarbrücken,Saarland,182971,Stadt
+Hamm,Nordrhein-Westfalen,179968,Stadt
+Ludwigshafen am Rhein,Rheinland-Pfalz,177222,Stadt
+Oldenburg (Oldb),Niedersachsen,176614,Stadt
+Mülheim an der Ruhr,Nordrhein-Westfalen,173050,Stadt
+Leverkusen,Nordrhein-Westfalen,168581,Stadt
+"Darmstadt, Wissenschaftsstadt",Hessen,167029,Gemeinde
+Osnabrück,Niedersachsen,166057,Stadt
+"Solingen, Klingenstadt",Nordrhein-Westfalen,165626,Gemeinde
+Paderborn,Nordrhein-Westfalen,156378,Stadt
+Herne,Nordrhein-Westfalen,155851,Stadt
+Heidelberg,Baden-Württemberg,155756,Stadt
+Neuss,Nordrhein-Westfalen,154317,Stadt
+Regensburg,Bayern,151389,Gemeinde
+Ingolstadt,Bayern,141185,Gemeinde
+Pforzheim,Baden-Württemberg,134912,Stadt
+Würzburg,Bayern,133258,Gemeinde
+Offenbach am Main,Hessen,132746,Stadt
+Fürth,Bayern,132036,Gemeinde
+Heilbronn,Baden-Württemberg,131986,Gemeinde
+Ulm,Baden-Württemberg,129882,Gemeinde
+Wolfsburg,Niedersachsen,129560,Stadt
+Göttingen,Niedersachsen,127259,Stadt
+Reutlingen,Baden-Württemberg,118852,Stadt
+Bremerhaven,Bremen,118610,Stadt
+Bottrop,Nordrhein-Westfalen,118535,Stadt
+Erlangen,Bayern,115928,Gemeinde
+Recklinghausen,Nordrhein-Westfalen,115344,Stadt
+Remscheid,Nordrhein-Westfalen,113828,Stadt
+Koblenz,Rheinland-Pfalz,113378,Stadt
+Bergisch Gladbach,Nordrhein-Westfalen,111361,Stadt
+Jena,Thüringen,109725,Stadt
+Salzgitter,Niedersachsen,104970,Stadt
+Trier,Rheinland-Pfalz,104342,Stadt
+Siegen,Nordrhein-Westfalen,102685,Gemeinde
+Moers,Nordrhein-Westfalen,101503,Stadt
+Gütersloh,Nordrhein-Westfalen,100479,Stadt
+Kaiserslautern,Rheinland-Pfalz,100426,Stadt
+Hildesheim,Niedersachsen,98510,Stadt
+Schwerin,Mecklenburg-Vorpommern,98308,Stadt
+"Hanau, Brüder-Grimm-Stadt",Hessen,97956,Gemeinde
+Flensburg,Schleswig-Holstein,96326,Stadt
+Esslingen am Neckar,Baden-Württemberg,96182,Stadt
+Gera,Thüringen,95608,Stadt
+Cottbus/Chóśebuz,Brandenburg,95123,Stadt
+Düren,Nordrhein-Westfalen,94568,Stadt
+Ludwigsburg,Baden-Württemberg,92858,Stadt
+Tübingen,Baden-Württemberg,92322,Gemeinde
+Iserlohn,Nordrhein-Westfalen,91811,Stadt
+Witten,Nordrhein-Westfalen,91808,Stadt
+Villingen-Schwenningen,Baden-Württemberg,89756,Stadt
+Ratingen,Nordrhein-Westfalen,89368,Stadt
+Gießen,Hessen,89179,Gemeinde
+"Zwickau, Hochschulstadt",Sachsen,87410,Stadt
+Konstanz,Baden-Württemberg,86919,Gemeinde
+Marl,Nordrhein-Westfalen,86766,Stadt
+Worms,Rheinland-Pfalz,86753,Stadt
+Lünen,Nordrhein-Westfalen,86163,Stadt
+Minden,Nordrhein-Westfalen,84013,Stadt
+Norderstedt,Schleswig-Holstein,82844,Stadt
+Velbert,Nordrhein-Westfalen,82463,Stadt
+Delmenhorst,Niedersachsen,81406,Stadt
+Neumünster,Schleswig-Holstein,79809,Stadt
+Viersen,Nordrhein-Westfalen,78373,Stadt
+Rheine,Nordrhein-Westfalen,77209,Stadt
+Bamberg,Bayern,77150,Gemeinde
+Troisdorf,Nordrhein-Westfalen,75901,Stadt
+Wilhelmshaven,Niedersachsen,75745,Stadt
+Gladbeck,Nordrhein-Westfalen,75499,Stadt
+Dessau-Roßlau,Sachsen-Anhalt,75402,Stadt
+Dorsten,Nordrhein-Westfalen,75277,Stadt
+Arnsberg,Nordrhein-Westfalen,74879,Stadt
+Lüneburg,Niedersachsen,74785,Stadt
+Detmold,Nordrhein-Westfalen,74278,Stadt
+Brandenburg an der Havel,Brandenburg,74113,Stadt
+Marburg,Hessen,73544,Gemeinde
+Castrop-Rauxel,Nordrhein-Westfalen,73282,Stadt
+Bocholt,Nordrhein-Westfalen,73257,Stadt
+Aschaffenburg,Bayern,73091,Gemeinde
+Bayreuth,Bayern,72940,Gemeinde
+Landshut,Bayern,71863,Gemeinde
+Lüdenscheid,Nordrhein-Westfalen,71212,Stadt
+Lippstadt,Nordrhein-Westfalen,68739,Stadt
+Kempten (Allgäu),Bayern,67645,Gemeinde
+Aalen,Baden-Württemberg,67621,Stadt
+Herford,Nordrhein-Westfalen,67503,Stadt
+Neuwied,Rheinland-Pfalz,67083,Stadt
+Dinslaken,Nordrhein-Westfalen,66993,Stadt
+Celle,Niedersachsen,66834,Stadt
+"Kerpen, Kolpingstadt",Nordrhein-Westfalen,66585,Gemeinde
+Grevenbroich,Nordrhein-Westfalen,65983,Stadt
+Weimar,Thüringen,65954,Stadt
+Rüsselsheim am Main,Hessen,65627,Stadt
+"Plauen, Hochschulstadt",Sachsen,65599,Stadt
+Fulda,Hessen,65434,Stadt
+Rosenheim,Bayern,65274,Gemeinde
+Schwäbisch Gmünd,Baden-Württemberg,64416,Stadt
+Dormagen,Nordrhein-Westfalen,63799,Stadt
+Offenburg,Baden-Württemberg,62993,Stadt
+Friedrichshafen,Baden-Württemberg,62796,Stadt
+"Neu-Ulm, GKSt",Bayern,62641,Gemeinde
+Hürth,Nordrhein-Westfalen,62160,Stadt
+Bergheim,Nordrhein-Westfalen,61611,Stadt
+Sindelfingen,Baden-Württemberg,61422,Stadt
+Herten,Nordrhein-Westfalen,60941,Stadt
+Wesel,Nordrhein-Westfalen,60785,Stadt
+"Neubrandenburg, Vier-Tore-Stadt",Mecklenburg-Vorpommern,60344,Gemeinde
+Euskirchen,Nordrhein-Westfalen,60021,Stadt
+Langenfeld (Rheinland),Nordrhein-Westfalen,59975,Stadt
+Garbsen,Niedersachsen,59903,Stadt
+Göppingen,Baden-Württemberg,58937,Stadt
+Unna,Nordrhein-Westfalen,58333,Stadt
+Hameln,Niedersachsen,58244,Stadt
+"Stolberg (Rhld.), Kupferstadt",Nordrhein-Westfalen,57684,Gemeinde
+Eschweiler,Nordrhein-Westfalen,57534,Stadt
+Waiblingen,Baden-Württemberg,57313,Stadt
+Frankfurt (Oder),Brandenburg,57107,Stadt
+Meerbusch,Nordrhein-Westfalen,57078,Stadt
+Nordhorn,Niedersachsen,56973,Stadt
+Baden-Baden,Baden-Württemberg,56881,Stadt
+Bad Homburg v. d. Höhe,Hessen,56688,Stadt
+Sankt Augustin,Nordrhein-Westfalen,56521,Stadt
+Lingen (Ems),Niedersachsen,56498,Stadt
+Pulheim,Nordrhein-Westfalen,56150,Stadt
+"Greifswald, Universitäts- und Hansestadt",Mecklenburg-Vorpommern,56092,Gemeinde
+"Görlitz, Hochschulstadt",Sachsen,55186,Stadt
+Hilden,Nordrhein-Westfalen,55157,Stadt
+Wetzlar,Hessen,54665,Stadt
+Schweinfurt,Bayern,54481,Gemeinde
+Bad Kreuznach,Rheinland-Pfalz,54168,Stadt
+Langenhagen,Niedersachsen,54142,Stadt
+Stralsund,Mecklenburg-Vorpommern,54094,Stadt
+Bad Salzuflen,Nordrhein-Westfalen,53958,Stadt
+Hattingen,Nordrhein-Westfalen,53044,Stadt
+Passau,Bayern,53039,Gemeinde
+Kleve,Nordrhein-Westfalen,53028,Stadt
+Neustadt an der Weinstraße,Rheinland-Pfalz,52945,Stadt
+Ahlen,Nordrhein-Westfalen,52666,Stadt
+Wolfenbüttel,Niedersachsen,52604,Stadt
+Frechen,Nordrhein-Westfalen,52309,Stadt
+Menden (Sauerland),Nordrhein-Westfalen,52255,Stadt
+Ibbenbüren,Nordrhein-Westfalen,51803,Stadt
+Böblingen,Baden-Württemberg,51483,Stadt
+Lörrach,Baden-Württemberg,51349,Stadt
+Elmshorn,Schleswig-Holstein,51342,Stadt
+Gummersbach,Nordrhein-Westfalen,51290,Stadt
+Peine,Niedersachsen,50987,Stadt
+Lahr/Schwarzwald,Baden-Württemberg,50775,Stadt
+Rastatt,Baden-Württemberg,50741,Stadt
+Ravensburg,Baden-Württemberg,50628,Stadt
+Bad Oeynhausen,Nordrhein-Westfalen,50620,Stadt
+Heidenheim an der Brenz,Baden-Württemberg,50618,Stadt
+Gronau (Westf.),Nordrhein-Westfalen,50547,Stadt
+Cuxhaven,Niedersachsen,49697,Stadt
+Speyer,Rheinland-Pfalz,49564,Stadt
+Leonberg,Baden-Württemberg,49480,Stadt
+Willich,Nordrhein-Westfalen,49413,Stadt
+Emden,Niedersachsen,49202,Stadt
+Bergkamen,Nordrhein-Westfalen,49143,Stadt
+Oranienburg,Brandenburg,49122,Stadt
+Straubing,Bayern,49002,Gemeinde
+"Freising, GKSt",Bayern,48928,Gemeinde
+Alsdorf,Nordrhein-Westfalen,48810,Stadt
+Erftstadt,Nordrhein-Westfalen,48772,Stadt
+Stade,Niedersachsen,48633,Stadt
+Herzogenrath,Nordrhein-Westfalen,48574,Stadt
+Landau in der Pfalz,Rheinland-Pfalz,48209,Stadt
+Bornheim,Nordrhein-Westfalen,48203,Stadt
+Hennef (Sieg),Nordrhein-Westfalen,48188,Stadt
+Frankenthal (Pfalz),Rheinland-Pfalz,48140,Stadt
+Rheda-Wiedenbrück,Nordrhein-Westfalen,48030,Stadt
+Dülmen,Nordrhein-Westfalen,47989,Stadt
+Bruchsal,Baden-Württemberg,47784,Stadt
+Soest,Nordrhein-Westfalen,47776,Stadt
+Singen (Hohentwiel),Baden-Württemberg,47621,Stadt
+Goslar,Niedersachsen,47419,Stadt
+"Neunkirchen, Kreisstadt",Saarland,47344,Gemeinde
+"Dachau, GKSt",Bayern,47138,Gemeinde
+Fellbach,Baden-Württemberg,47120,Stadt
+Albstadt,Baden-Württemberg,46950,Stadt
+Hof,Bayern,46778,Gemeinde
+Oberursel (Taunus),Hessen,46736,Stadt
+Melle,Niedersachsen,46436,Stadt
+Gotha,Thüringen,46400,Stadt
+Bünde,Nordrhein-Westfalen,46365,Stadt
+Filderstadt,Baden-Württemberg,46243,Stadt
+Kaufbeuren,Bayern,46193,Gemeinde
+Weinheim,Baden-Württemberg,45852,Stadt
+Schwerte an der Ruhr,Nordrhein-Westfalen,45821,Stadt
+Falkensee,Brandenburg,45720,Stadt
+Rottenburg am Neckar,Baden-Württemberg,45677,Stadt
+Brühl,Nordrhein-Westfalen,45555,Stadt
+Erkelenz,Nordrhein-Westfalen,45315,Stadt
+Rodgau,Hessen,45277,Stadt
+"Wittenberg, Lutherstadt",Sachsen-Anhalt,45249,Gemeinde
+Pinneberg,Schleswig-Holstein,44865,Stadt
+Neustadt am Rübenberge,Niedersachsen,44668,Stadt
+Bernau bei Berlin,Brandenburg,44597,Stadt
+Lehrte,Niedersachsen,44255,Stadt
+Memmingen,Bayern,44192,Gemeinde
+Seevetal,Niedersachsen,44158,Gemeinde
+"Erkrath, Fundort des Neanderthalers",Nordrhein-Westfalen,43706,Stadt
+Monheim am Rhein,Nordrhein-Westfalen,43630,Stadt
+Bietigheim-Bissingen,Baden-Württemberg,43556,Stadt
+"Homburg, Kreisstadt",Saarland,43382,Gemeinde
+Wismar,Mecklenburg-Vorpommern,43329,Stadt
+Kaarst,Nordrhein-Westfalen,43295,Stadt
+Heinsberg,Nordrhein-Westfalen,43163,Stadt
+Borken,Nordrhein-Westfalen,43035,Stadt
+Gifhorn,Niedersachsen,42726,Stadt
+Aurich,Niedersachsen,42612,Stadt
+Schwäbisch Hall,Baden-Württemberg,42598,Stadt
+Amberg,Bayern,42553,Gemeinde
+Siegburg,Nordrhein-Westfalen,42445,Stadt
+Weiden i.d.OPf.,Bayern,42444,Gemeinde
+Kamen,Nordrhein-Westfalen,42319,Stadt
+Kirchheim unter Teck,Baden-Württemberg,42299,Stadt
+Nettetal,Nordrhein-Westfalen,41955,Stadt
+Laatzen,Niedersachsen,41838,Stadt
+Buchholz in der Nordheide,Niedersachsen,41737,Stadt
+Dreieich,Hessen,41692,Stadt
+Schorndorf,Baden-Württemberg,41647,Stadt
+Freiberg,Sachsen,41519,Stadt
+Eberswalde,Brandenburg,41481,Stadt
+Wunstorf,Niedersachsen,41211,Stadt
+Hückelhoven,Nordrhein-Westfalen,41192,Stadt
+Leinfelden-Echterdingen,Baden-Württemberg,41185,Stadt
+Bensheim,Hessen,41124,Stadt
+"Neumarkt i.d.OPf., GKSt",Bayern,41103,Gemeinde
+Coburg,Bayern,41064,Gemeinde
+Völklingen,Saarland,40952,Stadt
+"Germering, GKSt",Bayern,40916,Gemeinde
+Buxtehude,Niedersachsen,40886,Stadt
+Schwabach,Bayern,40835,Gemeinde
+Löhne,Nordrhein-Westfalen,40826,Stadt
+Nürtingen,Baden-Württemberg,40773,Stadt
+Nordhausen,Thüringen,40767,Stadt
+Eisenach,Thüringen,40747,Stadt
+Ansbach,Bayern,40742,Gemeinde
+Königswinter,Nordrhein-Westfalen,40574,Stadt
+Ahaus,Nordrhein-Westfalen,40176,Stadt
+Würselen,Nordrhein-Westfalen,40145,Stadt
+Pirna,Sachsen,40128,Stadt
+Lemgo,Nordrhein-Westfalen,39905,Stadt
+Ostfildern,Baden-Württemberg,39778,Stadt
+Pirmasens,Rheinland-Pfalz,39761,Stadt
+Kehl,Baden-Württemberg,39584,Stadt
+Mettmann,Nordrhein-Westfalen,39542,Stadt
+Königs Wusterhausen,Brandenburg,39360,Stadt
+Freital,Sachsen,39281,Stadt
+"Hofheim am Taunus, Kreisstadt",Hessen,39259,Gemeinde
+Maintal,Hessen,38987,Stadt
+Ilmenau,Thüringen,38834,Stadt
+Backnang,Baden-Württemberg,38818,Stadt
+Langen (Hessen),Hessen,38785,Stadt
+Ettlingen,Baden-Württemberg,38578,Stadt
+Niederkassel,Nordrhein-Westfalen,38485,Stadt
+Coesfeld,Nordrhein-Westfalen,38237,Stadt
+Kamp-Lintfort,Nordrhein-Westfalen,38217,Stadt
+Greven,Nordrhein-Westfalen,38212,Stadt
+Haltern am See,Nordrhein-Westfalen,38142,Stadt
+Wesseling,Nordrhein-Westfalen,38106,Stadt
+Weißenfels,Sachsen-Anhalt,37929,Stadt
+"Neu-Isenburg, Hugenotten- und Waldenserstadt",Hessen,37926,Gemeinde
+Halberstadt,Sachsen-Anhalt,37898,Stadt
+Stendal,Sachsen-Anhalt,37850,Stadt
+Warendorf,Nordrhein-Westfalen,37703,Stadt
+"Saarlouis, Kreisstadt",Saarland,37667,Gemeinde
+"Bautzen / Budyšin, Hochschulstadt / Wysokošulske město",Sachsen,37566,Stadt
+"Fürstenfeldbruck, GKSt",Bayern,37420,Gemeinde
+Papenburg,Niedersachsen,37206,Stadt
+"Erding, GKSt",Bayern,37171,Gemeinde
+Beckum,Nordrhein-Westfalen,37133,Stadt
+Tuttlingen,Baden-Württemberg,37109,Stadt
+Sinsheim,Baden-Württemberg,37036,Stadt
+Winsen (Luhe),Niedersachsen,36961,Stadt
+Meppen,Niedersachsen,36930,Stadt
+Bitterfeld-Wolfen,Sachsen-Anhalt,36592,Stadt
+Cloppenburg,Niedersachsen,36565,Stadt
+Porta Westfalica,Nordrhein-Westfalen,36521,Stadt
+Mühlhausen/Thüringen,Thüringen,36353,Stadt
+Emsdetten,Nordrhein-Westfalen,36159,Stadt
+Bad Vilbel,Hessen,35961,Stadt
+"Limburg a. d. Lahn, Kreisstadt",Hessen,35938,Gemeinde
+Crailsheim,Baden-Württemberg,35755,Stadt
+Voerde (Niederrhein),Nordrhein-Westfalen,35661,Stadt
+Balingen,Baden-Württemberg,35623,Stadt
+"Dietzenbach, Kreisstadt",Hessen,35561,Gemeinde
+Datteln,Nordrhein-Westfalen,35473,Stadt
+St. Ingbert,Saarland,35453,Stadt
+Lage,Nordrhein-Westfalen,35054,Stadt
+"Deggendorf, GKSt",Bayern,35044,Gemeinde
+Ingelheim am Rhein,Rheinland-Pfalz,35016,Stadt
+Hemer,Nordrhein-Westfalen,35005,Stadt
+Geldern,Nordrhein-Westfalen,34962,Stadt
+Wedel,Schleswig-Holstein,34912,Stadt
+Goch,Nordrhein-Westfalen,34907,Stadt
+Jülich,Nordrhein-Westfalen,34890,Stadt
+Steinfurt,Nordrhein-Westfalen,34860,Stadt
+Suhl,Thüringen,34685,Stadt
+Rheinfelden (Baden),Baden-Württemberg,34674,Stadt
+Korschenbroich,Nordrhein-Westfalen,34600,Stadt
+Biberach an der Riß,Baden-Württemberg,34576,Stadt
+Ahrensburg,Schleswig-Holstein,34534,Stadt
+Viernheim,Hessen,34426,Stadt
+Merseburg,Sachsen-Anhalt,34392,Stadt
+Wermelskirchen,Nordrhein-Westfalen,34375,Stadt
+Seelze,Niedersachsen,34364,Stadt
+Herrenberg,Baden-Württemberg,34192,Stadt
+Kempen,Nordrhein-Westfalen,34105,Stadt
+Leer (Ostfriesland),Niedersachsen,34025,Stadt
+Kornwestheim,Baden-Württemberg,33980,Stadt
+Barsinghausen,Niedersachsen,33941,Stadt
+Stuhr,Niedersachsen,33913,Gemeinde
+Schwedt/Oder,Brandenburg,33730,Stadt
+Vechta,Niedersachsen,33728,Stadt
+Geesthacht,Schleswig-Holstein,33519,Stadt
+Zweibrücken,Rheinland-Pfalz,33323,Stadt
+"Forchheim, GKSt",Bayern,33017,Gemeinde
+Radebeul,Sachsen,32979,Stadt
+Bad Nauheim,Hessen,32894,Stadt
+Achim,Niedersachsen,32870,Stadt
+Uelzen,Niedersachsen,32821,Stadt
+Itzehoe,Schleswig-Holstein,32725,Stadt
+Nienburg (Weser),Niedersachsen,32608,Stadt
+Lampertheim,Hessen,32400,Stadt
+Weil am Rhein,Baden-Württemberg,32236,Stadt
+Wernigerode,Sachsen-Anhalt,32167,Stadt
+Delbrück,Nordrhein-Westfalen,32166,Stadt
+Fürstenwalde/Spree,Brandenburg,32002,Stadt
+Neuruppin,Brandenburg,31962,Stadt
+Naumburg (Saale),Sachsen-Anhalt,31940,Stadt
+Emmerich am Rhein,Nordrhein-Westfalen,31829,Stadt
+Radolfzell am Bodensee,Baden-Württemberg,31734,Stadt
+"Merzig, Kreisstadt",Saarland,31697,Gemeinde
+Mörfelden-Walldorf,Hessen,31638,Stadt
+Ganderkesee,Niedersachsen,31494,Gemeinde
+Oer-Erkenschwick,Nordrhein-Westfalen,31404,Stadt
+Georgsmarienhütte,Niedersachsen,31244,Stadt
+Rheinberg,Nordrhein-Westfalen,31172,Stadt
+Geestland,Niedersachsen,31093,Stadt
+Altenburg,Thüringen,31093,Stadt
+Burgdorf,Niedersachsen,31051,Stadt
+Walsrode,Niedersachsen,31019,Stadt
+Lohmar,Nordrhein-Westfalen,30992,Stadt
+Bernburg (Saale),Sachsen-Anhalt,30992,Stadt
+Weyhe,Niedersachsen,30975,Gemeinde
+Kreuztal,Nordrhein-Westfalen,30905,Stadt
+"Bad Hersfeld, Kreisstadt",Hessen,30846,Gemeinde
+Hoyerswerda / Wojerecy,Sachsen,30759,Stadt
+Rendsburg,Schleswig-Holstein,30633,Stadt
+Schönebeck (Elbe),Sachsen-Anhalt,30419,Stadt
+"Friedberg (Hessen), Kreisstadt",Hessen,30409,Gemeinde
+Bretten,Baden-Württemberg,30274,Stadt
+Werne,Nordrhein-Westfalen,30202,Stadt
+Idar-Oberstein,Rheinland-Pfalz,30170,Stadt
+Taunusstein,Hessen,30145,Stadt
+"Neuburg a.d.Donau, GKSt",Bayern,30135,Gemeinde
+Oelde,Nordrhein-Westfalen,30129,Stadt
+Haan,Nordrhein-Westfalen,30086,Stadt
+Rietberg,Nordrhein-Westfalen,30055,Stadt
+Andernach,Rheinland-Pfalz,30039,Stadt
+Gevelsberg,Nordrhein-Westfalen,30006,Stadt
+"Friedberg, St",Bayern,29953,Gemeinde
+"Schwandorf, GKSt",Bayern,29877,Gemeinde
+Winnenden,Baden-Württemberg,29876,Stadt
+Wedemark,Niedersachsen,29803,Gemeinde
+Einbeck,Niedersachsen,29751,Stadt
+Osterholz-Scharmbeck,Niedersachsen,29710,Stadt
+Bad Zwischenahn,Niedersachsen,29698,Gemeinde
+"Meschede, Kreis- und  Hochschulstadt",Nordrhein-Westfalen,29615,Gemeinde
+Werl,Nordrhein-Westfalen,29600,Stadt
+Gaggenau,Baden-Württemberg,29529,Stadt
+Ludwigsfelde,Brandenburg,29514,Stadt
+Emmendingen,Baden-Württemberg,29502,Stadt
+Ennepetal der Kluterthöhle,Nordrhein-Westfalen,29446,Stadt
+Riesa,Sachsen,29373,Stadt
+Griesheim,Hessen,29309,Stadt
+"Landsberg am Lech, GKSt",Bayern,29257,Gemeinde
+Tönisvorst,Nordrhein-Westfalen,29251,Stadt
+Baesweiler,Nordrhein-Westfalen,29206,Stadt
+Mühlheim am Main,Hessen,29194,Stadt
+Mechernich,Nordrhein-Westfalen,29187,Stadt
+Waltrop,Nordrhein-Westfalen,29177,Stadt
+Blankenfelde-Mahlow,Brandenburg,29129,Gemeinde
+Saalfeld/Saale,Thüringen,29086,Stadt
+"Güstrow, Barlachstadt",Mecklenburg-Vorpommern,28959,Gemeinde
+Vaihingen an der Enz,Baden-Württemberg,28798,Stadt
+Rödermark,Hessen,28753,Stadt
+Meißen,Sachsen,28753,Stadt
+Rösrath,Nordrhein-Westfalen,28709,Stadt
+Springe,Niedersachsen,28669,Stadt
+Arnstadt,Thüringen,28615,Stadt
+Bühl,Baden-Württemberg,28608,Stadt
+Geilenkirchen,Nordrhein-Westfalen,28494,Stadt
+"Unterschleißheim, St",Bayern,28482,Gemeinde
+Hattersheim am Main,Hessen,28467,Stadt
+Wangen im Allgäu,Baden-Württemberg,28412,Stadt
+Zeitz,Sachsen-Anhalt,28328,Stadt
+Henstedt-Ulzburg,Schleswig-Holstein,28325,Gemeinde
+"Garmisch-Partenkirchen, M",Bayern,28305,Gemeinde
+Kevelaer,Nordrhein-Westfalen,28296,Stadt
+Reinbek,Schleswig-Holstein,28274,Stadt
+Bramsche,Niedersachsen,28220,Stadt
+Kelkheim (Taunus),Hessen,28175,Stadt
+Höxter,Nordrhein-Westfalen,28166,Stadt
+Lohne (Oldenburg),Niedersachsen,28089,Stadt
+Wegberg,Nordrhein-Westfalen,28089,Stadt
+"Leichlingen (Rheinland), Blütenstadt",Nordrhein-Westfalen,28078,Gemeinde
+Bad Neuenahr-Ahrweiler,Rheinland-Pfalz,27961,Stadt
+Schwelm,Nordrhein-Westfalen,27953,Stadt
+Baunatal,Hessen,27929,Stadt
+"Königsbrunn, St",Bayern,27879,Gemeinde
+"Heppenheim (Bergstraße), Kreisstadt",Hessen,27864,Gemeinde
+Geislingen an der Steige,Baden-Württemberg,27791,Stadt
+Ehingen (Donau),Baden-Württemberg,27764,Stadt
+Wiesloch,Baden-Württemberg,27731,Stadt
+Strausberg,Brandenburg,27719,Stadt
+Teltow,Brandenburg,27682,Stadt
+Sundern (Sauerland),Nordrhein-Westfalen,27654,Stadt
+Grimma,Sachsen,27529,Stadt
+Northeim,Niedersachsen,27326,Stadt
+"Olching, St",Bayern,27310,Gemeinde
+Neukirchen-Vluyn,Nordrhein-Westfalen,27140,Stadt
+Verden (Aller),Niedersachsen,27121,Stadt
+Weinstadt,Baden-Württemberg,27074,Stadt
+Werder (Havel),Brandenburg,27065,Stadt
+"Butzbach, Friedrich-Ludwig-Weidig-Stadt",Hessen,27046,Gemeinde
+"Pfaffenhofen a.d.Ilm, St",Bayern,26996,Gemeinde
+Rheinbach,Nordrhein-Westfalen,26918,Stadt
+Hamminkeln,Nordrhein-Westfalen,26873,Stadt
+Leimen,Baden-Württemberg,26873,Stadt
+Hohen Neuendorf,Brandenburg,26857,Stadt
+Lübbecke,Nordrhein-Westfalen,26815,Stadt
+Mühlacker,Baden-Württemberg,26787,Stadt
+Achern,Baden-Württemberg,26733,Stadt
+Hennigsdorf,Brandenburg,26677,Stadt
+Overath,Nordrhein-Westfalen,26663,Stadt
+"Kulmbach, GKSt",Bayern,26625,Gemeinde
+Weiterstadt,Hessen,26583,Stadt
+Unterhaching,Bayern,26507,Gemeinde
+Neckarsulm,Baden-Württemberg,26431,Stadt
+Schloß Holte-Stukenbrock,Nordrhein-Westfalen,26297,Stadt
+Heiligenhaus,Nordrhein-Westfalen,26252,Stadt
+"Zirndorf, St",Bayern,26243,Gemeinde
+Remseck am Neckar,Baden-Württemberg,26188,Stadt
+"Lauf a.d.Pegnitz, St",Bayern,26106,Gemeinde
+Wetter (Ruhr),Nordrhein-Westfalen,26090,Stadt
+"Geretsried, St",Bayern,25997,Gemeinde
+Selm,Nordrhein-Westfalen,25969,Stadt
+Delitzsch,Sachsen,25895,Stadt
+Nordenham,Niedersachsen,25889,Stadt
+"Friedrichsdorf, Philipp-Reis-Stadt",Hessen,25871,Gemeinde
+"Lindau (Bodensee), GKSt",Bayern,25845,Gemeinde
+Verl,Nordrhein-Westfalen,25762,Stadt
+"Waldkraiburg, St",Bayern,25737,Gemeinde
+"Idstein, Hochschulstadt",Hessen,25736,Gemeinde
+Öhringen,Baden-Württemberg,25673,Stadt
+Horb am Neckar,Baden-Württemberg,25651,Stadt
+Aschersleben,Sachsen-Anhalt,25647,Stadt
+Rinteln,Niedersachsen,25602,Stadt
+Espelkamp,Nordrhein-Westfalen,25576,Stadt
+"Harsewinkel, Die Mähdrescherstadt",Nordrhein-Westfalen,25523,Gemeinde
+"Roth, St",Bayern,25458,Gemeinde
+"St. Wendel, Kreisstadt",Saarland,25441,Gemeinde
+Salzkotten,Nordrhein-Westfalen,25429,Stadt
+Brilon,Nordrhein-Westfalen,25424,Stadt
+Pfungstadt,Hessen,25415,Stadt
+Sangerhausen,Sachsen-Anhalt,25392,Stadt
+Groß-Gerau,Hessen,25388,Stadt
+Bingen am Rhein,Rheinland-Pfalz,25384,Stadt
+Schleswig,Schleswig-Holstein,25352,Stadt
+Petershagen,Nordrhein-Westfalen,25340,Stadt
+Markkleeberg,Sachsen,25331,Stadt
+Bedburg,Nordrhein-Westfalen,25316,Stadt
+Obertshausen,Hessen,25316,Stadt
+"Zittau, Hochschulstadt",Sachsen,25286,Stadt
+Syke,Niedersachsen,25270,Stadt
+Lüdinghausen,Nordrhein-Westfalen,25265,Stadt
+Stutensee,Baden-Württemberg,25259,Stadt
+Norden,Niedersachsen,25178,Stadt
+Wiehl,Nordrhein-Westfalen,25164,Stadt
+Helmstedt,Niedersachsen,25099,Stadt
+Rathenow,Brandenburg,25087,Stadt
+Bad Honnef,Nordrhein-Westfalen,25061,Stadt
+Waldshut-Tiengen,Baden-Württemberg,25019,Stadt
+Meiningen,Thüringen,25002,Stadt
+Ellwangen (Jagst),Baden-Württemberg,25001,Stadt
+Calw,Baden-Württemberg,25001,Stadt
+Warstein,Nordrhein-Westfalen,24988,Stadt
+Rottweil,Baden-Württemberg,24985,Stadt
+Vaterstetten,Bayern,24981,Gemeinde
+Weingarten,Baden-Württemberg,24940,Stadt
+Meckenheim,Nordrhein-Westfalen,24925,Stadt
+Rudolstadt,Thüringen,24852,Stadt
+Bad Oldesloe,Schleswig-Holstein,24846,Stadt
+Schmallenberg,Nordrhein-Westfalen,24711,Stadt
+Varel,Niedersachsen,24704,Stadt
+Eisenhüttenstadt,Brandenburg,24703,Stadt
+Olpe,Nordrhein-Westfalen,24695,Stadt
+Wandlitz,Brandenburg,24503,Gemeinde
+"Starnberg, St",Bayern,24471,Gemeinde
+Freudenstadt,Baden-Württemberg,24464,Stadt
+Mosbach,Baden-Württemberg,24459,Stadt
+Plettenberg,Nordrhein-Westfalen,24429,Stadt
+Haren (Ems),Niedersachsen,24365,Stadt
+Übach-Palenberg,Nordrhein-Westfalen,24277,Stadt
+Lennestadt,Nordrhein-Westfalen,24238,Stadt
+"Herzogenaurach, St",Bayern,24237,Gemeinde
+Sprockhövel,Nordrhein-Westfalen,24232,Stadt
+Leutkirch im Allgäu,Baden-Württemberg,24226,Stadt
+Köthen (Anhalt),Sachsen-Anhalt,24110,Stadt
+Husum,Schleswig-Holstein,24090,Stadt
+Isernhagen,Niedersachsen,24074,Gemeinde
+Bad Mergentheim,Baden-Württemberg,24023,Stadt
+Westerstede,Niedersachsen,23938,Stadt
+Jüchen,Nordrhein-Westfalen,23926,Stadt
+Nagold,Baden-Württemberg,23864,Stadt
+Döbeln,Sachsen,23819,Stadt
+Ronnenberg,Niedersachsen,23814,Stadt
+Alfter,Nordrhein-Westfalen,23719,Gemeinde
+Limbach-Oberfrohna,Sachsen,23673,Stadt
+"Senden, St",Bayern,23641,Gemeinde
+Attendorn,Nordrhein-Westfalen,23554,Stadt
+Neu Wulmstorf,Niedersachsen,23550,Gemeinde
+Kaltenkirchen,Schleswig-Holstein,23502,Stadt
+Hann. Münden,Niedersachsen,23478,Stadt
+Senftenberg/Zły Komorow,Brandenburg,23466,Stadt
+Sehnde,Niedersachsen,23431,Stadt
+"Gersthofen, St",Bayern,23427,Gemeinde
+Moormerland,Niedersachsen,23365,Gemeinde
+"Gelnhausen, Barbarossastadt, Kreisstadt",Hessen,23290,Gemeinde
+"Weilheim i.OB, St",Bayern,23279,Gemeinde
+Warburg,Nordrhein-Westfalen,23252,Stadt
+"Bad Kissingen, GKSt",Bayern,23223,Gemeinde
+Staßfurt,Sachsen-Anhalt,23181,Stadt
+Metzingen,Baden-Württemberg,23178,Stadt
+"Riedstadt, Büchnerstadt",Hessen,23146,Gemeinde
+"Quedlinburg, Welterbestadt",Sachsen-Anhalt,23139,Gemeinde
+Rotenburg (Wümme),Niedersachsen,23117,Stadt
+Bad Soden am Taunus,Hessen,23103,Stadt
+Vreden,Nordrhein-Westfalen,23099,Stadt
+Netphen,Nordrhein-Westfalen,23080,Stadt
+"Dillenburg, Oranienstadt",Hessen,22974,Gemeinde
+Salzwedel,Sachsen-Anhalt,22964,Stadt
+"Kitzingen, GKSt",Bayern,22936,Gemeinde
+"Neusäß, St",Bayern,22904,Gemeinde
+"Korbach, Kreisstadt",Hessen,22901,Stadt
+Rastede,Niedersachsen,22896,Gemeinde
+"Haar, St",Bayern,22878,Gemeinde
+Wertheim,Baden-Württemberg,22874,Stadt
+Sonneberg,Thüringen,22843,Stadt
+Laupheim,Baden-Württemberg,22839,Stadt
+Ottobrunn,Bayern,22829,Gemeinde
+Apolda,Thüringen,22787,Stadt
+Herdecke,Nordrhein-Westfalen,22772,Stadt
+Überlingen,Baden-Württemberg,22735,Stadt
+Bad Rappenau,Baden-Württemberg,22703,Stadt
+Friesoythe,Niedersachsen,22685,Stadt
+Ditzingen,Baden-Württemberg,22666,Stadt
+Eppingen,Baden-Württemberg,22666,Stadt
+Stadthagen,Niedersachsen,22638,Stadt
+Edewecht,Niedersachsen,22632,Gemeinde
+Wallenhorst,Niedersachsen,22614,Gemeinde
+Karben,Hessen,22600,Stadt
+Burg,Sachsen-Anhalt,22585,Stadt
+Lengerich,Nordrhein-Westfalen,22557,Stadt
+Bad Salzungen,Thüringen,22557,Stadt
+Quickborn,Schleswig-Holstein,22521,Stadt
+Soltau,Niedersachsen,22511,Stadt
+"Eisleben, Lutherstadt",Sachsen-Anhalt,22505,Gemeinde
+"Mühldorf a.Inn, St",Bayern,22503,Gemeinde
+Waghäusel,Baden-Württemberg,22466,Stadt
+Büdingen,Hessen,22411,Stadt
+Eschborn,Hessen,22403,Stadt
+Eislingen/Fils,Baden-Württemberg,22325,Stadt
+"Aichach, St",Bayern,22015,Gemeinde
+Heide,Schleswig-Holstein,22002,Stadt
+Rees,Nordrhein-Westfalen,21913,Stadt
+Gauting,Bayern,21860,Gemeinde
+Gardelegen,Sachsen-Anhalt,21822,Stadt
+Donaueschingen,Baden-Württemberg,21790,Stadt
+Zülpich,Nordrhein-Westfalen,21780,Stadt
+Schwetzingen,Baden-Württemberg,21767,Stadt
+Bad Krozingen,Baden-Württemberg,21755,Stadt
+Mössingen,Baden-Württemberg,21751,Stadt
+"Sonthofen, St",Bayern,21734,Gemeinde
+Germersheim,Rheinland-Pfalz,21715,Stadt
+Hockenheim,Baden-Württemberg,21623,Stadt
+Lindlar,Nordrhein-Westfalen,21615,Gemeinde
+Wipperfürth,Nordrhein-Westfalen,21604,Stadt
+Osterode am Harz,Niedersachsen,21598,Stadt
+Büren,Nordrhein-Westfalen,21593,Stadt
+Radevormwald auf der Höhe,Nordrhein-Westfalen,21565,Stadt
+Eckernförde,Schleswig-Holstein,21563,Stadt
+Dillingen/ Saar,Saarland,21529,Stadt
+Versmold,Nordrhein-Westfalen,21513,Stadt
+Waldkirch,Baden-Württemberg,21510,Stadt
+Ilsede,Niedersachsen,21469,Gemeinde
+Glauchau,Sachsen,21442,Stadt
+Stadtallendorf,Hessen,21425,Stadt
+Elsdorf,Nordrhein-Westfalen,21424,Stadt
+"Günzburg, GKSt",Bayern,21423,Gemeinde
+Zossen,Brandenburg,21412,Stadt
+Karlsfeld,Bayern,21403,Gemeinde
+Halle (Westf.),Nordrhein-Westfalen,21393,Stadt
+Schifferstadt,Rheinland-Pfalz,21387,Stadt
+Flörsheim am Main,Hessen,21344,Stadt
+"Seligenstadt, Einhardstadt",Hessen,21298,Gemeinde
+Rheinstetten,Baden-Württemberg,21267,Stadt
+Groß-Umstadt,Hessen,21245,Stadt
+Xanten,Nordrhein-Westfalen,21179,Stadt
+Wildeshausen,Niedersachsen,21155,Stadt
+Panketal,Brandenburg,21153,Gemeinde
+Spremberg/Grodk,Brandenburg,21140,Stadt
+Westoverledingen,Niedersachsen,21127,Gemeinde
+Zerbst/Anhalt,Sachsen-Anhalt,21124,Stadt
+Neufahrn b.Freising,Bayern,21061,Gemeinde
+Luckenwalde,Brandenburg,21010,Stadt
+Schortens,Niedersachsen,20995,Stadt
+Stadtlohn,Nordrhein-Westfalen,20946,Stadt
+Geseke,Nordrhein-Westfalen,20930,Stadt
+Sondershausen,Thüringen,20910,Stadt
+"Traunstein, GKSt",Bayern,20877,Gemeinde
+"Puchheim, St",Bayern,20858,Gemeinde
+Senden,Nordrhein-Westfalen,20844,Gemeinde
+Bad Waldsee,Baden-Württemberg,20838,Stadt
+"Dingolfing, St",Bayern,20749,Gemeinde
+Wülfrath,Nordrhein-Westfalen,20731,Stadt
+"Enger, Widukindstadt",Nordrhein-Westfalen,20688,Gemeinde
+Schramberg,Baden-Württemberg,20610,Stadt
+Tettnang,Baden-Württemberg,20520,Stadt
+Werdau,Sachsen,20520,Stadt
+Bruchköbel,Hessen,20509,Stadt
+Fröndenberg/Ruhr,Nordrhein-Westfalen,20504,Stadt
+"Lichtenfels, St",Bayern,20488,Gemeinde
+Coswig,Sachsen,20479,Stadt
+Wachtberg,Nordrhein-Westfalen,20471,Gemeinde
+Herborn,Hessen,20421,Stadt
+Haßloch,Rheinland-Pfalz,20396,Gemeinde
+Ochtrup,Nordrhein-Westfalen,20394,Stadt
+Burgwedel,Niedersachsen,20379,Stadt
+"Traunreut, St",Bayern,20379,Gemeinde
+Duderstadt,Niedersachsen,20375,Stadt
+"Nördlingen, GKSt",Bayern,20352,Gemeinde
+Schopfheim,Baden-Württemberg,20332,Stadt
+Steinhagen,Nordrhein-Westfalen,20302,Gemeinde
+Neunkirchen-Seelscheid,Nordrhein-Westfalen,20283,Gemeinde
+Waren (Müritz),Mecklenburg-Vorpommern,20260,Stadt
+Nottuln,Nordrhein-Westfalen,20205,Gemeinde
+Blieskastel,Saarland,20197,Stadt
+"Neustrelitz, Residenzstadt",Mecklenburg-Vorpommern,20191,Gemeinde
+Lilienthal,Niedersachsen,20166,Gemeinde
+Hörstel,Nordrhein-Westfalen,20166,Stadt
+Borna,Sachsen,20131,Stadt
+Nidderau,Hessen,20119,Stadt
+Müllheim im Markgräflerland,Baden-Württemberg,20097,Stadt
+Telgte,Nordrhein-Westfalen,20069,Stadt
+Uetze,Niedersachsen,20064,Gemeinde
+Wilnsdorf,Nordrhein-Westfalen,20039,Gemeinde
+Wittmund,Niedersachsen,20037,Stadt
+Kürten,Nordrhein-Westfalen,20033,Gemeinde
+Meinerzhagen,Nordrhein-Westfalen,20019,Stadt
+"Moosburg a.d.Isar, St",Bayern,20012,Gemeinde

@@ -1,0 +1,17 @@
+[project]
+name = "klimarat-finder"
+version = "0.1.0"
+description = "Find official Klimaräte in German municipalities using Perplexity Sonar API"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx",
+    "openai>=2.30.0",
+    "openpyxl>=3.1.5",
+    "pandas",
+    "python-dotenv",
+    "tqdm",
+    "geopy",
+]
+
+[project.scripts]
+klimarat-finder = "main:main"
